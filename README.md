@@ -2,7 +2,9 @@
 
 크리스마스 밤, 도토리를 받고 폭탄을 피하는 다람쥐 게임.
 
-▶ 플레이: https://kwj-legend.github.io/dotori-game/
+▶ 플레이: https://kwj-legend.github.io/dotori-game/play/
+
+(play/index.html은 index.html과 같은 게임이에요. 게임을 고치면 둘 다 바꿔야 해요.)
 
 - PC: ← → (또는 A/D) 이동 · 두 번 누르면 대시 · Space 점프 · P 일시정지
 - 휴대폰: 화면 왼쪽/오른쪽 누르기 · 같은 쪽 톡톡 두 번 대시
